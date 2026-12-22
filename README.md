@@ -2,7 +2,7 @@
 
 A desk robot arm with 4 motors that holds a phone and moves it for you.
 
-**Status: prototype. Nothing has been printed or powered yet, and the building and wiring guide is still being checked. Do not build from it yet.** All pictures are 3D renders.
+**Status: prototype. Nothing has been printed or powered yet.** The guide, the fit of the parts and the cable movement have only been checked on a computer.
 
 ![3D render of the arm](docs/pictures/picture_1_cover.png)
 
@@ -21,6 +21,8 @@ To use them offline, download the repo (green **Code** button, **Download ZIP**)
 ## Wiring
 
 ![Wiring plan](docs/pictures/wiring_plan.png)
+
+The neck cables were simulated through the full turn of each joint and never go tight. Leave 8.5 cm of cable between each lower motor plug and its clip, and tape the spare above the clip.
 
 ## Files
 
