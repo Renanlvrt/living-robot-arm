@@ -1,0 +1,23 @@
+# only the visualisers, 3D models and print file belong here
+node_modules/
+__pycache__/
+*.py[cod]
+*.log
+*.tmp
+.env*
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+# sliced files, CAD backups and videos: big, and can be made again
+*.gcode
+*.gcode.3mf
+*.f3d
+*.f3z
+*.mp4
+# old versions and private notes
+old*/
+*_v[0-9]*.html
+*EMAIL*
+CRITIC*
